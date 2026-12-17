@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3959-check-good-integer](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Hash Table
 |  |
 | ------- |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [3959-check-good-integer](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Bracket Sequences
 |  |
 | ------- |
