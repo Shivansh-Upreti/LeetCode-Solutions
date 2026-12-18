@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2942-find-words-containing-character](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/2942-find-words-containing-character) |
+| [3856-trim-trailing-vowels](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
