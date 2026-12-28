@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [2595-number-of-even-and-odd-bits](https://github.com/Shivansh-Upreti/LeetCode-Solutions/tree/master/2595-number-of-even-and-odd-bits) |
 ## Simulation
 |  |
 | ------- |
